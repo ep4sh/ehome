@@ -68,7 +68,7 @@ ingress:
     # kubernetes.io/ingress.class: nginx
     # kubernetes.io/tls-acme: "true"
   hosts:
-    - host: ep4sh.ru
+    - host: ep4sh.tech
       paths:
         - path: /
           pathType: ImplementationSpecific

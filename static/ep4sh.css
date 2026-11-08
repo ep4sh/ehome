@@ -12,6 +12,11 @@ margin-y: 0;
 padding-y: 0;
 }
 
+.menu a {
+color: black;
+text-decoration: none;
+}
+
 .menu a:hover {
 text-decoration:  none;
 }

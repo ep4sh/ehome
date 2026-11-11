@@ -1,8 +1,8 @@
 
-ehome - web app serving [my home page](https://ep4sh.ru)
+ehome - web app serving [my home page](https://ep4sh.tech)
 
 ## Description
-![ep4sh](https://ep4sh.ru/static/ep4sh.png)  
+![ep4sh](https://ep4sh.tech/static/ep4sh.png)
 A simple Go-based HTTP frontend for dogfooding, self-created services.  
 Feel free to checkout templates for details. K8s friendly.
 
